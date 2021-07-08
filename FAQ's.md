@@ -51,5 +51,3 @@ This typically happens when you have multiple systems that use the same core (IE
 To overcome this, name the core cfg file the same as the folder which contains your ROMs. (IE: For Game Boy, rather than "Gambette.cfg" name the file "Game Boy.cfg", presuming your ROMs are in a folder called "Game Boy".
 
 ***
-
-Not found your answer? Head on over to the discussions tab and ask the community!
